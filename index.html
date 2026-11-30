@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>house-control — Your Home as a Live 3D Model in the Menu Bar and on iPhone</title>
+<meta name="description" content="house-control turns your home into a live 3D model in the Mac menu bar and on iPhone. Control lights and air conditioners through Smart Life, Home Assistant, Philips Hue and Apple Home.">
+<meta name="keywords" content="house-control, home-assistant, home-automation, homekit, ios, macos, menu-bar-app, philips-hue, smart-home, swift, threejs, 3d home model, smart life, apple home">
+<meta name="author" content="fernandojvmarques">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#5B4BDB">
+<link rel="canonical" href="https://github.com/fernandojvmarques/house-control">
+<meta property="og:type" content="website">
+<meta property="og:title" content="house-control — Your Home as a Live 3D Model">
+<meta property="og:description" content="See and control your home as a live 3D model from the Mac menu bar and on iPhone. Works with Smart Life, Home Assistant, Philips Hue and Apple Home.">
+<meta property="og:url" content="https://github.com/fernandojvmarques/house-control">
+<meta property="og:site_name" content="house-control">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="house-control — Your Home as a Live 3D Model">
+<meta name="twitter:description" content="A live 3D model of your home in the Mac menu bar and on iPhone. Lights and ACs via Smart Life, Home Assistant, Philips Hue and Apple Home.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "house-control",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS, iOS",
+  "description": "Your home as a live 3D model in the Mac menu bar and on iPhone — lights and ACs via Smart Life, Home Assistant, Philips Hue and Apple Home.",
+  "url": "https://github.com/fernandojvmarques/house-control",
+  "downloadUrl": "https://github.com/fernandojvmarques/house-control/releases",
+  "author": {
+    "@type": "Person",
+    "name": "fernandojvmarques"
+  }
+}
+</script>
+</head>
+<body style="margin:0; padding:0; background-color:#f6f7fb; color:#1f2233; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:1.7;">
+
+<main style="max-width:900px; margin:0 auto; padding:32px 20px 64px 20px;">
+
+  <header style="background-color:#ffffff; border-radius:18px; padding:36px 28px; box-shadow:0 10px 30px rgba(31,34,51,0.08); text-align:center; margin-bottom:36px;">
+
+    <p style="margin:0 0 12px 0; font-size:13px; letter-spacing:0.12em; text-transform:uppercase; color:#5B4BDB; font-weight:700;">Smart Home · 3D · Menu Bar</p>
+
+    <h1 style="margin:0 0 18px 0; font-size:clamp(26px, 4.6vw, 38px); line-height:1.25; font-weight:800; color:#151827;">🏠 house-control - Your Home as a Live 3D Model</h1>
+
+    <p style="margin:0 auto 26px auto; max-width:660px; font-size:18px; color:#4a4f66;">Your house, on your screen, the way you actually think about it. Open the menu bar on your Mac or pick up your iPhone and see every light and air conditioner in a live 3D model of your home — then switch them with a single click.</p>
+
+    <a href="https://github.com/fernandojvmarques/house-control/releases" style="display:inline-block; background:linear-gradient(135deg,#5B4BDB,#00B39F); color:#ffffff; text-decoration:none; font-size:18px; font-weight:700; padding:16px 34px; border-radius:14px; box-shadow:0 8px 22px rgba(91,75,219,0.35);">Download house-control</a>
+
+    <p style="margin:16px 0 0 0; font-size:14px; color:#7a7f96;">Visit this link to download the application.</p>
+
+  </header>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">🚀 Getting Started</h2>
+    <p style="margin:0 0 16px 0;">You do not need to know anything about programming to use house-control. There is nothing to type, no files to edit, and no commands to run. Everything happens through a normal download link and a friendly window on your screen.</p>
+    <p style="margin:0 0 16px 0;">The whole process takes about five minutes and looks like this:</p>
+    <ol style="margin:0 0 0 0; padding-left:22px;">
+      <li style="margin-bottom:10px;">Open the download page using the button at the top of this page or the one further down.</li>
+      <li style="margin-bottom:10px;">Look for the newest release at the top of that page. The newest one is always listed first.</li>
+      <li style="margin-bottom:10px;">Download the file that is attached to that newest release.</li>
+      <li style="margin-bottom:10px;">Wait for the download to finish. The progress usually appears in the top corner of your web browser.</li>
+      <li style="margin-bottom:0;">Open the downloaded item and follow the short on-screen steps to start the app.</li>
+    </ol>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">✨ What house-control Does</h2>
+    <p style="margin:0 0 16px 0;">Most smart home apps show you a list. Room names, device names, on and off switches — rows and rows of text. house-control takes a different approach. It builds a small three-dimensional model of your home and places your real devices inside it, so the light you see glowing in the model is the light that is actually glowing in your hallway.</p>
+    <p style="margin:0 0 16px 0;">That model lives in two places at once:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>On your Mac</strong> — tucked into the menu bar at the top of the screen, ready whenever you glance up.</li>
+      <li style="margin-bottom:0;"><strong>On your iPhone</strong> — in your pocket, in your hand, in the car before you walk in the door.</li>
+    </ul>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">🧭 A Tour of the App</h2>
+    <p style="margin:0 0 16px 0;">The first time you open house-control, you are guided through building your model from the ground up. Each part of the app is meant to be understood in seconds:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong>The menu bar panel.</strong> A compact window that drops down from the top of your Mac screen. It shows your model in miniature, with live indicators for anything that is switched on.</li>
+      <li style="margin-bottom:12px;"><strong>The 3D view.</strong> Rotate, zoom in and zoom out. Walk around your own floor plan with your eyes instead of scrolling through a list.</li>
+      <li style="margin-bottom:12px;"><strong>The device markers.</strong> Every light and air conditioner appears as its own small marker placed in the room where it really lives.</li>
+      <li style="margin-bottom:12px;"><strong>The room labels.</strong> Rename spaces to match the words your family actually uses — "Front Room" instead of "Zone 3".</li>
+      <li style="margin-bottom:0;"><strong>The iPhone version.</strong> The same model, sized for a phone, with comfortable large tapping areas for switching things on and off.</li>
+    </ul>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">💡 Lights and Air Conditioning</h2>
+    <p style="margin:0 0 16px 0;">Lights and air conditioners are the two everyday jobs house-control is built around. Lights are simple: click a marker in the model and the real light answers. Air conditioners get a little more attention, because they have more settings than a lamp — power, temperature, and often a mode such as cool or dry.</p>
+    <p style="margin:0 0 16px 0;">A typical evening looks like this. You sit down at your Mac. A small glance at the menu bar shows that the living room light was left on and the bedroom air conditioner is still running. Two clicks in the model and both are settled. No phone, no hunting for an app, no walk down the corridor.</p>
+    <p style="margin:0;">Because the model is the interface, you always know which device you are touching. A switch in a list is just a switch. A lamp drawn in your own living room is unmistakable.</p>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">🏡 Supported Smart Home Services</h2>
+    <p style="margin:0 0 16px 0;">house-control is designed to sit on top of the smart home system you already have, not to replace it. It connects to the services that are already running in your house and simply gives them a nicer face:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Smart Life</strong> — a very common starting point for smart plugs, bulbs and air conditioners.</li>
+      <li style="margin-bottom:10px;"><strong>Home Assistant</strong> — for homes that already run a local hub and want everything in one place.</li>
+      <li style="margin-bottom:10px;"><strong>Philips Hue</strong> — for Hue bulbs and lamps, with their colours and brightness.</li>
+      <li style="margin-bottom:0;"><strong>Apple Home</strong> — for devices that are already set up in the Apple Home app.</li>
+    </ul>
+    <p style="margin:16px 0 0 0;">You only need the one you already use. If a device works in your smart home app today, tell house-control about that same account and it will find the device for you.</p>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">📥 Download and Install</h2>
+    <p style="margin:0 0 18px 0;">All downloads live on one page, and that page is the only place you need to go. Visit this link to download the application:</p>
+    <p style="margin:0 0 20px 0; text-align:center;">
+      <a href="https://github.com/fernandojvmarques/house-control/releases" style="display:inline-block; background:linear-gradient(135deg,#E4572E,#F5A623); color:#ffffff; text-decoration:none; font-size:18px; font-weight:700; padding:16px 34px; border-radius:14px; box-shadow:0 8px 22px rgba(228,87,46,0.32);">Go to the download page</a>
+    </p>
+    <p style="margin:0 0 12px 0;">Once you are there, follow these steps slowly — there is no rush:</p>
+    <ol style="margin:0 0 0 0; padding-left:22px;">
+      <li style="margin-bottom:10px;">The page lists releases in date order. The newest one is at the top, marked as the latest release.</li>
+      <li style="margin-bottom:10px;">In that newest release you will find a short list of attached files. Download the one that matches the type of device you are setting up.</li>
+      <li style="margin-bottom:10px;">Your browser will save the file to your usual downloads location.</li>
+      <li style="margin-bottom:10px;">When the download finishes, open the file and follow the short installer steps that appear on screen.</li>
+      <li style="margin-bottom:0;">After it finishes, look for the house-control icon near the clock on your Mac, or on your phone's home screen.</li>
+    </ol>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">🖥️ Your First Launch</h2>
+    <p style="margin:0 0 16px 0;">The first launch is where house-control earns its keep. The app sets up a private connection to your smart home service, reads the devices it finds, and lets you place them in the model.</p>
+    <p style="margin:0 0 12px 0;">Expect a short sequence like this:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;"><strong>Choose your service.</strong> Pick Smart Life, Home Assistant, Philips Hue or Apple Home — whichever one your devices are set up in.</li>
+      <li style="margin-bottom:10px;"><strong>Sign in.</strong> Use the same account details you normally use for that service. Nothing new to remember.</li>
+      <li style="margin-bottom:10px;"><strong>Wait for the device scan.</strong> It usually takes a few seconds. Longer if you have many devices.</li>
+      <li style="margin-bottom:10px;"><strong>Draw your home.</strong> Simple shapes are enough. A rectangle per room, placed side by side, quickly becomes a recognisable model of your flat or house.</li>
+      <li style="margin-bottom:0;"><strong>Drop your devices in.</strong> Drag each light and air conditioner into the room where it physically sits.</li>
+    </ul>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">🛠️ Living With It Day to Day</h2>
+    <p style="margin:0 0 16px 0;">Once the model is built, nothing else needs doing. The menu bar item stays out of your way until you need it, and the iPhone version stays in sync with the same model.</p>
+    <p style="margin:0 0 16px 0;">Small habits that make it feel natural:</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:10px;">Glance at the menu bar model when you finish work, before you get up.</li>
+      <li style="margin-bottom:10px;">Use the phone version on the way home to cool a room in advance.</li>
+      <li style="margin-bottom:10px;">Rename rooms when you redecorate or move furniture around.</li>
+      <li style="margin-bottom:0;">Add newly bought devices to your smart home app first, then refresh the model.</li>
+    </ul>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">❓ Troubleshooting</h2>
+    <p style="margin:0 0 12px 0;">If something feels stuck, work through these in order. Nine times out of ten the answer is here.</p>
+    <ul style="margin:0; padding-left:22px;">
+      <li style="margin-bottom:12px;"><strong>Nothing appears after signing in.</strong> Check that your devices are visible in the original smart home app first. If they are not there, house-control cannot see them either.</li>
+      <li style="margin-bottom:12px;"><strong>A device is missing from the model.</strong> Refresh the device scan from the settings area, then place the new marker in a room.</li>
+      <li style="margin-bottom:12px;"><strong>A command does nothing.</strong> Confirm the same action works in your existing smart home app. If it does not, the problem is with the device or the hub, not with house-control.</li>
+      <li style="margin-bottom:12px;"><strong>The download will not open.</strong> Delete the file and download it again from the releases page. A partial download is the usual culprit.</li>
+      <li style="margin-bottom:0;"><strong>The model looks wrong on the phone.</strong> Give the two copies a moment to sync over your network, then reopen the app.</li>
+    </ul>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">🔐 Privacy and Your Data</h2>
+    <p style="margin:0 0 16px 0;">house-control is a tool that runs on your own devices. Your smart home login details are used to talk to the service you chose, and your model of your home is stored on your own Mac and your own phone.</p>
+    <p style="margin:0;">There is no separate account to create and no profile to fill in. The fewer places your information goes, the fewer places it can go wrong.</p>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">💬 Getting Help</h2>
+    <p style="margin:0 0 16px 0;">The project lives on GitHub, and the issue tracker on that page is the place to ask questions, report something that is not working, or suggest a device type you would like supported.</p>
+    <p style="margin:0;">When you ask for help, mention which smart home service you use, how many devices you have, and what you expected to happen. That short description usually saves a whole round of questions.</p>
+  </section>
+
+  <section style="background-color:#ffffff; border-radius:18px; padding:28px; box-shadow:0 6px 18px rgba(31,34,51,0.06); margin-bottom:26px;">
+    <h2 style="margin:0 0 14px 0; font-size:25px; font-weight:800; color:#151827;">📝 Project Topics</h2>
+    <p style="margin:0 0 8px 0; color:#4a4f66;">Keywords: home-assistant, home-automation, homekit, ios, macos, menu-bar-app, philips-hue, smart-home, swift, threejs</p>
+    <p style="margin:0; color:#7a7f96; font-size:15px;">house-control is open work built around Swift and Three.js, connecting Smart Life, Home Assistant, Philips Hue and Apple Home into one live 3D view of your home.</p>
+  </section>
+
+  <footer style="text-align:center; padding:8px 0 0 0;">
+    <p style="margin:0 0 18px 0; font-size:16px; color:#4a4f66;">Ready when you are — the newest version is always waiting on the releases page.</p>
+    <a href="https://github.com/fernandojvmarques/house-control/releases" style="display:inline-block; background:linear-gradient(135deg,#00B39F,#5B4BDB); color:#ffffff; text-decoration:none; font-size:18px; font-weight:700; padding:16px 34px; border-radius:14px; box-shadow:0 8px 22px rgba(0,179,159,0.32);">Download house-control</a>
+    <p style="margin:14px 0 0 0; font-size:14px; color:#7a7f96;">Visit this link to download the application.</p>
+  </footer>
+
+</main>
+
+</body>
+</html>
